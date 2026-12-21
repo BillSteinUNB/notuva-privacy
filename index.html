@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self'; img-src 'self'">
+<meta name="description" content="See where Notuva saves notes, what happens when you sync, and how to export your work or delete your account.">
+<title>Privacy policy · Notuva</title>
+<link rel="stylesheet" href="privacy.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en-CA" href="./">
+<link rel="alternate" hreflang="fr-CA" href="fr.html">
+</head>
+<body id="top">
+<header><span><img width="39" height="39" src="mark.svg" alt="">Notuva</span>
+<a lang="fr" hreflang="fr-CA" href="fr.html">Français</a></header>
+<main>
+<div class="intro">
+<time datetime="2026-12-21">Effective December 21, 2026</time>
+<h1>Privacy policy</h1>
+<p>You choose where your notes live. Start on one device, sync through Notuva Cloud or keep your synced library on a computer you trust.</p>
+<ul class="summary">
+<li><strong>Guest</strong>Your notes stay in this app or browser unless you share, export or back them up.</li>
+<li><strong>Notuva Cloud</strong>Supabase hosts the synced notebook in its Canadian database region.</li>
+<li><strong>My server</strong>Your chosen computer stores the synced notebook. Supabase still handles sign-in.</li>
+</ul>
+</div>
+<div class="read">
+<nav aria-label="Contents"><span>On this page</span>
+<a href="#choices">Storage choices</a>
+<a href="#account">Sign-in</a>
+<a href="#sharing">Sharing and services</a>
+<a href="#retention">Safeguards and retention</a>
+<a href="#delete">Delete your account</a>
+<a href="#contact">Privacy requests</a>
+</nav>
+<article>
+<section id="choices">
+<h2>Where your notes go</h2>
+<p>Bill Stein, the developer of Notuva at Stein Digital in Canada, is responsible for this policy. It covers the Notuva preview on iPhone, iPad, Windows and the web, its account service and this site.</p>
+<p><strong>As a guest</strong>, you can write, draw, import, organize and search without an account. Your local library stays separate when you sign in. Your device, browser or backup service may copy local data according to your settings.</p>
+<p><strong>When you turn on sync</strong>, the chosen server receives workspace and folder names, note titles and text, handwriting, drawings, imported pages, searchable text, links, tags, edit history needed to reconcile changes and deletion markers. This lets your devices share the same notebook and resolve conflicting edits. Each device keeps an offline copy.</p>
+<p><strong>My server</strong> uses Tailscale to connect to a computer you select. Supabase records its address, database identifier and your storage choice, and issues short-lived sign-in tickets. Notebook content synced to that server is not copied into Notuva Cloud by this feature. Changing storage leaves your previous library in place.</p>
+</section>
+<section id="account">
+<h2>Your account and sign-in</h2>
+<p>Supabase handles sign-in, account recovery and access checks. It stores an account identifier, email, sign-in identities and session information. If you use a password, the app sends it to Supabase over a protected connection for verification. The app does not save the password in your notebook.</p>
+<p>If you choose Apple, Google or GitHub where available, the provider verifies your identity and can share an identifier, email address and basic profile information. Apple may supply a private relay email. Choosing another email can open a different account. Notuva does not send notebook contents to these providers for login.</p>
+<p>To keep you signed in, Notuva stores session credentials in the Apple Keychain, the desktop operating system’s protected storage where available, or the current browser tab’s session storage. Sign out before sharing a device.</p>
+</section>
+<section id="sharing">
+<h2>When information leaves your device</h2>
+<p><strong>Pairing and exports.</strong> Pairing shares the open note with a device you choose. The Apple app can use the camera to scan a code and local network access to connect. You can decline these permissions. The other device may keep a copy. Ordinary note exports and workspace backups are unencrypted files.</p>
+<p><strong>Updates and this page.</strong> The installed Windows app can check GitHub for releases even in guest mode. The GitHub check sends no notes or account credentials. Turn it off in Settings under Windows updates. A private server can also supply updates to signed-in devices. GitHub Pages hosts this policy and receives web requests when you open it.</p>
+<p><strong>Service data.</strong> Hosting, account, network and sign-in providers can process IP addresses, browser or device details, timestamps and error or security logs to operate and protect their services. Providers may process information outside Canada, where local laws can permit access by authorities. We may disclose information when required by law.</p>
+<p>Notuva does not sell your personal information, use advertising trackers or send notes to AI services in this preview. If you send feedback, the developer uses the contact details and information you provide to respond and resolve the issue.</p>
+</section>
+<section id="retention">
+<h2>How long copies remain</h2>
+<p>Sync uses HTTPS and account-based access controls. The selected server can read synced notes. <strong>Sync is not end-to-end encrypted.</strong> Use a device passcode, keep exports private and use sample content during the preview. A workspace organizes your notes inside the same account.</p>
+<p>Your account information and synced notebooks remain while you keep them in the service. Move a note to Trash and remove it permanently to delete its contents from the active library after sync. A minimal deletion marker may remain to prevent older copies from restoring it.</p>
+<p>Signing out clears your saved sign-in on that device. Offline copies, including unsent edits, may remain until you clear app or browser data. Save any work you want to keep first. Personal servers, other devices and exports are controlled by their owners.</p>
+<p>Service logs, support messages and backups may remain for security, error recovery, resolving a request or meeting legal duties. Providers apply their retention schedules. Backup copies can persist until rotation. We retain support information only as long as needed for these purposes.</p>
+</section>
+<section id="delete">
+<h2>How to delete your account</h2>
+<ol><li>Export anything you need and finish syncing any edits you want to keep.</li><li>In the updated app, open <strong>Account → Delete account</strong>. If you just signed up, you can also start from the storage screen. Update older previews first.</li><li>Sign in again if prompted. Review the account email and confirm permanent deletion. Wait for the result before closing Notuva.</li></ol>
+<p>Successful deletion removes your Notuva sign-in, storage preference, outstanding server tickets and notebooks in the active Notuva Cloud database, including Trash. It does not delete your Apple, Google or GitHub account. If you used Apple, you can also remove Notuva under <strong>Settings → your name → Sign in with Apple</strong>.</p>
+<p>Deletion cannot erase files on other devices, independent personal servers, older backups or exported copies. Sign out and remove the remaining device data, and ask your personal server operator to clear any copies you do not control. If you cannot access the account, use the private contact below.</p>
+</section>
+<section id="contact">
+<h2>Questions and privacy requests</h2>
+<p>Use the email listed in <a href="https://billsteincs.com/#contact">Bill Stein’s contact section</a> and include “Notuva privacy” in the subject. You can ask for access, corrections or deletion, withdraw consent, raise a concern or ask about processing outside Canada. We may need to verify your identity. Please do not send passwords, sign-in codes or private notes.</p>
+<p>You can stop optional syncing by signing out and using the guest library. Withdrawing consent for account services can limit those features. You may also contact the <a href="https://www.priv.gc.ca/en/report-a-concern/">Office of the Privacy Commissioner of Canada</a> or the applicable provincial authority.</p>
+<p>We will post changes here with a new effective date and seek consent for new purposes when required.</p>
+</section>
+</article>
+</div>
+</main>
+<footer><span>Notuva · Stein Digital</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
