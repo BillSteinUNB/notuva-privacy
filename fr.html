@@ -17,7 +17,7 @@
 <a lang="en" hreflang="en-CA" href="./">English</a></header>
 <main>
 <div class="intro">
-<time datetime="2026-12-22">En vigueur le 22 décembre 2026</time>
+<time datetime="2026-12-23">En vigueur le 23 décembre 2026</time>
 <h1>Politique de confidentialité</h1>
 <p>Vous choisissez où conserver vos notes. Écrivez sur un seul appareil, synchronisez vos notes avec Notuva Cloud ou utilisez un ordinateur de confiance comme serveur.</p>
 <ul class="summary">
@@ -31,6 +31,7 @@
 <a href="#choices">Stockage</a>
 <a href="#account">Connexion</a>
 <a href="#writing">Écriture et rétroaction</a>
+<a href="#ask">Questions facultatives à l’IA</a>
 <a href="#sharing">Partage et services</a>
 <a href="#retention">Protection et conservation</a>
 <a href="#delete">Suppression du compte</a>
@@ -61,13 +62,21 @@
 <p>Le rétablissement de votre écriture d’origine n’envoie rien. Si vous ouvrez une session et choisissez <strong>Send feedback</strong>, Notuva transmet à Supabase le motif choisi, le contexte (exercice ou carnet), le mode et l’intensité de la correction ainsi qu’un reçu aléatoire. Cela s’applique aussi si vous conservez vos notes sur votre propre serveur. Le rapport ne contient ni écriture manuscrite, ni texte de note, ni identifiant de page, ni profil d’écriture. En mode invité, vous pouvez partager un résumé au moyen de l’application de votre choix.</p>
 <p>Nous utilisons les totaux pour améliorer les corrections. Ces compteurs ne contiennent aucun identifiant de compte et subsistent après la suppression du compte. Pour limiter le nombre d’envois par jour et éviter les doublons, le service conserve séparément votre identifiant de compte, la date et les reçus. Il efface ces données au prochain envoi valide après la fin de la journée en temps universel (UTC) ou lors de la suppression du compte. Les journaux techniques et les sauvegardes sont décrits ci-dessous.</p>
 </section>
+<section id="ask">
+<h2>Questions sur une note</h2>
+<p><strong>La fonction Ask est facultative.</strong> Vous pouvez la masquer dans les réglages de votre compte. L’ouverture, la recherche et la synchronisation des notes ne les transmettent pas à un modèle de langage. Votre appareil prépare une question et jusqu’à six extraits. Ceux-ci peuvent comprendre des mots sélectionnés, du texte tapé, une transcription manuscrite ou du texte extrait d’une page importée. Vérifiez le contenu et retirez les renseignements sensibles avant tout envoi. Obtenez le consentement des personnes concernées avant de communiquer leurs renseignements.</p>
+<p><strong>Réponses locales.</strong> Sur les appareils Apple compatibles, Ask on this device utilise le modèle local d’Apple Intelligence. Si vous lancez l’assistant personnel et choisissez Ask on Mac, votre appareil transmet la question et les extraits à votre propre serveur pour traitement local sur le Mac. La vérification de la connexion ne transmet aucun extrait.</p>
+<p><strong>Copie pour ChatGPT.</strong> Le presse-papiers reçoit les consignes, la question et les extraits. La copie d’une réponse comprend aussi les sources. Sur iPhone et iPad, ces copies expirent après dix minutes et restent sur cet appareil. Sous Windows et sur le Web, les réglages du système concernant l’historique et le partage du presse-papiers s’appliquent. L’ouverture de ChatGPT ne transmet aucun extrait. Vous décidez si vous voulez coller et envoyer le texte.</p>
+<p><strong>Envoi à OpenAI.</strong> Si vous associez séparément un abonnement ChatGPT admissible sur votre Mac personnel, le bouton Send to OpenAI transmet la question et les extraits vérifiés à OpenAI par l’intermédiaire de ce Mac pour obtenir une réponse. Cela peut utiliser le quota de votre abonnement ou vos crédits. Ask ne joint aucune image, ne donne pas accès à la bibliothèque et ne répète pas automatiquement une demande. L’arrêt d’une demande ne permet pas de récupérer les données déjà transmises. OpenAI peut traiter les données hors du Canada, notamment aux États-Unis. Consultez la <a href="https://openai.com/policies/privacy-policy/" rel="noreferrer">politique de confidentialité d’OpenAI</a> et vos <a href="https://chatgpt.com/settings/usage" rel="noreferrer">paramètres d’utilisation</a>.</p>
+<p><strong>Conservation.</strong> La fermeture d’Ask efface la réponse dans Notuva. L’assistant du Mac ne conserve pas l’historique des conversations et demande à OpenAI de ne pas enregistrer la réponse. Les règles de conservation d’OpenAI continuent de s’appliquer. L’assistant conserve localement les identifiants d’inscription et un libellé de compte masqué pour les connexions ultérieures. Les jetons de connexion restent en mémoire pendant l’utilisation. Arrêtez l’assistant pour vous déconnecter et utilisez les paramètres de ChatGPT pour révoquer l’accès. La suppression du compte Notuva n’efface pas les renseignements copiés dans d’autres services.</p>
+</section>
 <section id="sharing">
 <h2>Quand les données quittent votre appareil</h2>
 <p><strong>Jumelage et exportation.</strong> Le jumelage transmet la note ouverte à un appareil de votre choix. L’application Apple peut utiliser la caméra pour lire un code et le réseau local pour se connecter. Vous pouvez refuser ces permissions. L’autre appareil peut conserver une copie. Les fichiers d’exportation ordinaires et les sauvegardes des espaces de travail ne sont pas chiffrés.</p>
 <p><strong>Images de pages.</strong> Vous pouvez vérifier et partager les images des pages choisies. Elles comprennent les tracés d’origine et les arrière-plans PDF importés. Vérifiez si les images contiennent des renseignements privés. Le modèle de demande facultatif copie des instructions générales dans votre presse-papiers. Si vous choisissez une autre application ou un service comme ChatGPT, ses propres pratiques de confidentialité s’appliquent à ce que vous lui transmettez.</p>
 <p><strong>Mises à jour et site Web.</strong> L’application Windows installée peut vérifier les mises à jour sur GitHub même en mode invité, sans lui envoyer vos notes ni vos identifiants de connexion. Vous pouvez désactiver cette option dans les réglages de mise à jour de Windows de l’application. Un serveur privé peut aussi fournir des mises à jour aux appareils connectés. GitHub Pages héberge la présente politique et reçoit les requêtes de consultation.</p>
 <p><strong>Données techniques.</strong> Supabase peut conserver l’adresse IP et les renseignements sur le logiciel utilisé pendant une session pour protéger les comptes et diagnostiquer les problèmes. Les fournisseurs de services d’hébergement, de gestion de comptes, de réseau et de connexion peuvent traiter les adresses IP, les caractéristiques du navigateur ou de l’appareil, les dates, les heures et les journaux d’erreurs ou de sécurité pour gérer et protéger leurs services. Certains renseignements peuvent être traités à l’extérieur du Canada, où les lois locales peuvent autoriser leur consultation par les autorités. Nous pouvons communiquer des renseignements si la loi l’exige.</p>
-<p>Notuva ne vend pas vos renseignements personnels. Cette version n’utilise aucun outil de suivi publicitaire et n’envoie pas vos notes à des services d’intelligence artificielle. Si vous transmettez des commentaires, le développeur utilise les coordonnées et les renseignements fournis pour vous répondre et résoudre le problème.</p>
+<p>Notuva ne vend pas vos renseignements personnels. Cette version n’utilise aucun outil de suivi publicitaire. Si vous transmettez des commentaires, le développeur utilise les coordonnées et les renseignements fournis pour vous répondre et résoudre le problème.</p>
 </section>
 <section id="retention">
 <h2>Durée de conservation des copies</h2>
